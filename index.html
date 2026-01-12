@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Mi Segunda Entrega</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="pagina-inicio">   <!-- ←CLASE para usar desde el css -->
+
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-success">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="index.html">Home</a> <!-- aca hago que al presionar home no se valla y cante error -->
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menu">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link active" href="index.html">Inicio</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="pages/galeria.html">Galería</a>
+              
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="pages/contacto.html">Contacto</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main class="p-0">
+<div class="hero"> <!-- clase para el baner -->
+  <h1 class="text-light titulo-hero">Esta es la Segunda Entrega </h1>
+</div>
+<div class="container text-center mt-5">
+
+    <section class="mb-5">
+      <h1>Bienvenidos a mi proyecto</h1>
+      <p>
+        Este sitio web fue creado como parte de una práctica de HTML y CSS.
+        La idea es aplicar estructura semántica, estilos básicos y Bootstrap.
+      </p>
+    </section>
+
+    <section class="mb-5">
+      <h2>¿Qué vas a encontrar acá?</h2>
+      <p>
+        En este sitio vas a poder recorrer distintas secciones y ver cómo se fue
+        construyendo el proyecto paso a paso.
+      </p>
+
+      <ul class="list-unstyled">
+        <li>✅ Página de inicio con presentación del sitio</li>
+        <li>🖼️ Galería de imágenes organizada</li>
+        <li>📩 Sección de contacto con formulario</li>
+      </ul>
+    </section>
+
+    <section class="mb-5">
+      <h2>Sobre Este Projecto!</h2>
+      <p>
+         Este sitio fue creado para entregar un segundo trabajo practico
+         espero estar a la altura de lo pedido por ustedes,
+         FEDERICO Y ALEJANDRO
+      </p>
+
+      <ul class="list-unstyled">
+        <li>Utilizando HTML5 (estructura y etiquetas semánticas)</li>
+        <li>Las imágenes cuentan con texto alternativo (alt) para mejorar la accesibilidad.</li>
+        <li>se utilizan componentes de Bootstrap por ende ya es responsive</li>
+      </ul>
+    </section>
+
+    <section class="mb-5">
+      <h2>Explorá el sitio</h2>
+      <p>
+        Podés visitar la sección <strong>Galería</strong> para ver las imágenes,
+        o ir a <strong>Contacto</strong> para enviarme un mensaje.
+      </p>
+      
+<img src="img/fondo.jpg"
+     alt="Fotografía de una computadora mostrando código"
+     class="img-fluid mt-3 rounded"
+     style="max-width: 350px;">
+
+    </section>
+</div>
+  </main>
+
+  <footer class="bg-primary text-light text-center p-3 footer-inicio">
+    <p>© 2026 - Mi Proyecto</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

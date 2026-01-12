@@ -1,0 +1,86 @@
+
+body{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+h1, h2, h3 {
+  color: #333;
+}
+
+
+.pagina-inicio nav{
+  margin-top: 0;
+}
+
+.pagina-inicio .footer-inicio{
+  margin-top: 60px;
+}
+
+/* Hero */
+.hero {
+  height: 20vh;
+  background-image: url("../img/fondo.jpg"); /* Volvemos a la imagen original */
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero h1{
+  color: white;
+  background-color: rgba(0,0,0,0.5);
+  padding: 10px 20px;
+  border-radius: 10px;
+  font-size: 32px;
+}
+
+
+/* CONTENIDO DEL INICIO con la clase pagina inicio */
+
+
+.pagina-inicio .container.text-center{
+  background-color: white;
+  padding: 25px;
+  border-radius: 10px;
+  margin-top: 30px;
+  max-width: 720px;
+}
+
+
+/*aca trabajo con los FOOTERS */
+
+
+.pagina-contacto .footer-contacto{
+  margin-top: 60px;
+}
+.pagina-galeria .footer-galeria{
+  margin-top: 60px;
+}
+.titulo-hero{
+  font-size: 42px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: white;
+  background-color: rgba(0,0,0,0.55);
+  padding: 12px 28px;
+  border-radius: 8px;
+}
+.galeria-img{
+  width: 100%;
+  height: 220px;       
+  object-fit: cover;   
+}
+/* Media Query para móviles */
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 24px;
+  }
+
+  .pagina-inicio .container.text-center {
+    padding: 20px;
+  }
+}
